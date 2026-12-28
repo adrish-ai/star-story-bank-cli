@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "star-story-bank"
+version = "0.2.0"
+description = "Git and Obsidian-friendly Markdown brag-doc & STAR story bank with BM25 competency search, rubric gap linter, and promo-packet exporter"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Adrish AI", email = "support@adrish.app" }]
+
+[project.scripts]
+starbank = "starbank.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
